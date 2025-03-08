@@ -16,8 +16,8 @@ A Spring Boot e-commerce solution showcasing Colombian artisan jewelry to Swiss 
 - Julián Mejía (Programmer)
 
 ### Key Pages
-1. [Deliverable](/wiki/Entregable)
-2. [Style Guide](/wiki/Style-Guide)
-3. [Programming Rules](/wiki/Programming-Rules)
-4. [Features](/wiki/Features)
+1. [Deliverable](Deliverable.md)
+2. [Java Google Style Guide](https://google.github.io/styleguide/javaguide.html)
+3. [Programming Rules](Programming-rules.md)
+4. [Features](Features.md)
 5. [Screenshots](/wiki/Screenshots)
