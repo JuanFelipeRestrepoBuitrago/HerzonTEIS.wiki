@@ -1,7 +1,7 @@
 # Programming-Rules
 
 ## General Rules
-1. Comment functions, classes and methods with Javadoc
+1. Comment functions, classes and methods with Javadoc in english
 
 ## Controllers Rules
 1. Max 5 handler methods per controller
@@ -41,9 +41,9 @@
 
 ## General
 
-### 1. Comment Functions, Classes, and Methods with Javadoc
+### 1. Comment Functions, Classes, and Methods with Javadoc in English
 **What it means**:
-Use Javadoc comments to document classes, methods, and functions.
+Use Javadoc comments to document classes, methods, and functions in English.
 
 **Why**:
 - **Clarity**: Provides a clear description of the purpose and functionality.
