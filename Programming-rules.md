@@ -1,5 +1,8 @@
 # Programming-Rules
 
+## General Rules
+1. Comment functions, classes and methods with Javadoc
+
 ## Controllers Rules
 1. Max 5 handler methods per controller
 2. @GetMapping/@PostMapping only
@@ -27,13 +30,41 @@
 
 
 ## Table of Contents
-1. [Controllers](#controllers)
-2. [Services](#services)
-3. [Repositories](#repositories)
-4. [Views](#views)
-5. [Security](#security)
+1. [General](#general)
+2. [Controllers](#controllers)
+3. [Services](#services)
+4. [Repositories](#repositories)
+5. [Views](#views)
+6. [Security](#security)
 
 ---
+
+## General
+
+### 1. Comment Functions, Classes, and Methods with Javadoc
+**What it means**:
+Use Javadoc comments to document classes, methods, and functions.
+
+**Why**:
+- **Clarity**: Provides a clear description of the purpose and functionality.
+- **Readability**: Makes the code more understandable for other developers.
+- **Documentation**: Helps generate API documentation automatically.
+
+**How to implement**:
+```java
+/**
+ * Represents a user in the system.
+ */
+public class User {
+    /**
+     * Returns the user's full name.
+     * @return The user's full name.
+     */
+    public String getFullName() {
+        // Implementation...
+    }
+}
+```
 
 ## Controllers
 
