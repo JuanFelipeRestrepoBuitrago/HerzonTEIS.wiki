@@ -5,10 +5,11 @@
 
 
 ## Verbal Model
-HERZON connects Swiss luxury markets with Colombian artisans through:
-- **Actors**: Swiss Customers, Admins
-- **Scope**: Jewelry sales, auctions
-- **Solution**: Secure platform with cultural storytelling
+HERZON is a Swiss luxury jewelry brand specializing in exclusive and meticulously crafted pieces using the finest Colombian materials, including gold and emeralds. Our platform offers a distinguished selection of fine jewelry, combining Swiss craftsmanship with the wealth of Colombian resources to create elegant and culturally inspired designs.
+- **Actors**: Customers, Admins
+- **Scope**: Online sales and exclusive auctions of luxury jewelry
+- **Problem statement**: While Colombian gold and emeralds are globally recognized for their superior quality, discerning customers often struggle to access them through a platform that maintains the highest Swiss standards of excellence. Luxury buyers demand exclusivity, authenticity, and a seamless, high-end shopping experience when investing in fine jewelry.
+- **Solution**: HERZON offers a secure and refined platform where customers can explore and purchase exclusive jewelry crafted from the world's most exquisite Colombian materials. By prioritizing authenticity, exclusivity, and a seamless digital experience, HERZON offers a sophisticated yet simple shopping experience tailored to the expectations of the luxury market
 
 ## Class Diagram
 
