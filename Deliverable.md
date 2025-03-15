@@ -1,7 +1,8 @@
 # Deliverable
 
 ## Logo
-![HERZON Logo](logo.png)
+![HERZON LOGO](https://github.com/user-attachments/assets/b86e20b3-49da-4af0-b396-452833a37459)
+
 
 ## Verbal Model
 HERZON connects Swiss luxury markets with Colombian artisans through:
