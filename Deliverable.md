@@ -17,4 +17,4 @@ HERZON is a Swiss luxury jewelry brand specializing in exclusive and meticulousl
 
 ## Architecture
 
-[![Architecture Diagram](https//www.linktoarchitecturediagram.com)](https//www.linktoarchitecturediagram.com)
+![image](https://github.com/user-attachments/assets/1e9f0f91-7663-49e2-8264-aa843b7dccc4)
