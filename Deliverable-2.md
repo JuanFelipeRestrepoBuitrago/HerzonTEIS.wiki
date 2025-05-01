@@ -8,6 +8,7 @@
 - [Architecture](#architecture)
 - [Features](#features)
   - [Translation](#translation)
+  - [Gold and Silver Price API](#gold-and-silver-price-api)
   - [Unit Testing](#unit-testing)
   - [Rest Endpoint](#rest-endpoint)
   - [Production Deployment](#production-deployment)
@@ -41,6 +42,40 @@ This feature was implemented using the Google Translate API.
 
 <img width="1511" alt="image" src="https://github.com/user-attachments/assets/21c1e9c9-d8cf-4709-ac5e-2abd48507b71" />
 <img width="1511" alt="image" src="https://github.com/user-attachments/assets/e772db5b-c4ba-454c-95a0-f9f213d8c954" />
+
+### Gold and Silver Price API
+
+The application now includes a REST endpoint that fetches real-time prices of gold (XAU) and silver (XAG) from GoldAPI and displays them in the header of the website. This feature enhances the user experience by providing up-to-date market information, which is crucial for customers making informed decisions about purchasing luxury jewelry made from precious metals.
+
+The endpoint is accessible via the URL: `https://herzon-teis.duckdns.org/api/metals/prices?metal={metal_symbol}`, where `metal_symbol` can be `XAU` for gold or `XAG` for silver. It returns a JSON response containing the current price of the specified metal in USD. For example, a request to `https://herzon-teis.duckdns.org/api/metals/prices?metal=XAU` might return:
+
+```json
+{
+  "timestamp": 1746057600,
+  "metal": "XAU",
+  "currency": "USD",
+  "exchange": "FOREXCOM:XAUUSD",
+  "symbol": "FOREXCOM:XAUUSD",
+  "prev_close_price": 3288.445,
+  "open_price": 3288.445,
+  "low_price": 3234.48,
+  "high_price": 3290.46,
+  "open_time": 1746057600,
+  "price": 3240.15,
+  "ch": -48.3,
+  "chp": -1.47,
+  "ask": 3240.72
+}
+```
+<img width="1511" alt="image" src="https://github.com/user-attachments/assets/0d6ca06f-37bd-4921-95dd-d75aa5c17d16" />
+
+**Implementation Details**:
+- The backend uses a Spring Boot REST controller (`MetalPriceController`) to make HTTP requests to GoldAPI (`https://www.goldapi.io/api/{metal}/USD`) using the `HttpClient` from Java.
+- The API key for GoldAPI is securely stored in `application.properties` and injected into the controller using Spring's `@Value` annotation.
+- The frontend (`header.html`) uses JavaScript (`fetch`) to call the `/api/metals/prices` endpoint on each reload, updating the displayed prices for gold and silver in the desktop and mobile views.
+- Error handling is implemented both in the backend (returning a 500 status with an error message if the request fails) and in the frontend (displaying "No disponible" if the API call fails).
+
+This feature adds significant value to HERZON by providing transparency and real-time market data, aligning with the expectations of luxury customers who value informed purchasing decisions.
 
 ### Unit Testing
 
