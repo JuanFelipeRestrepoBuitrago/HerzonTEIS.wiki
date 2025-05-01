@@ -4,6 +4,15 @@ A Spring Boot e-commerce solution showcasing Colombian artisan jewelry to Swiss 
 
 Visit the live demo at [Herzon](https://herzon-teis.duckdns.org)
 
+## Table of Contents
+
+- [Deliverable 1](Deliverable-1.md)
+- [Deliverable 2](Deliverable-2.md)
+- [Deployment](Deployment.md)
+- [Screenshots](Screenshots.md)
+- [Features](Features.md)
+- [Programming Rules](Programming-rules.md)
+
 ## Features
 - User authentication (Admin/Customer)
 - Jewelry catalog
