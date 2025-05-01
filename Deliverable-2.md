@@ -35,9 +35,11 @@ HERZON is a Swiss luxury jewelry brand specializing in exclusive and meticulousl
 
 ### Translation
 
-The application supports multiple languages, allowing users to switch between English and Spanish. This feature enhances accessibility for a wider audience. 
-![Translation Feature](./screenshots/translation-2.png)
-This feature was implemented with the google translate API.
+The app supports multiple languages, allowing users to switch between English, Portuguese, French, German, and Spanish. This feature improves accessibility for a wider audience.
+
+This feature was implemented using the Google Translate API.
+
+<img width="382" alt="image" src="https://github.com/user-attachments/assets/e8e54392-08d0-40a0-9d59-76a4894bdb5e" />
 
 ### Unit Testing
 
