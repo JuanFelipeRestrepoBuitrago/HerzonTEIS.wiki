@@ -39,7 +39,8 @@ The app supports multiple languages, allowing users to switch between English, P
 
 This feature was implemented using the Google Translate API.
 
-<img width="382" alt="image" src="https://github.com/user-attachments/assets/e8e54392-08d0-40a0-9d59-76a4894bdb5e" />
+<img width="1511" alt="image" src="https://github.com/user-attachments/assets/21c1e9c9-d8cf-4709-ac5e-2abd48507b71" />
+<img width="1511" alt="image" src="https://github.com/user-attachments/assets/e772db5b-c4ba-454c-95a0-f9f213d8c954" />
 
 ### Unit Testing
 
