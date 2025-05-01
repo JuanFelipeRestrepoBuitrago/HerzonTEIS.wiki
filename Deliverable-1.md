@@ -1,4 +1,11 @@
-# Deliverable
+# Deliverable 1
+
+## Table of Contents
+
+- [Logo](#logo)
+- [Verbal Model](#verbal-model)
+- [Class Diagram](#class-diagram)
+- [Architecture](#architecture)
 
 ## Logo
 ![HERZON LOGO](https://github.com/user-attachments/assets/b86e20b3-49da-4af0-b396-452833a37459)

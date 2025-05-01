@@ -6,12 +6,12 @@ Visit the live demo at [Herzon](https://herzon-teis.duckdns.org)
 
 ## Table of Contents
 
-- [Deliverable 1](Deliverable-1.md)
-- [Deliverable 2](Deliverable-2.md)
-- [Deployment](Deployment.md)
-- [Screenshots](Screenshots.md)
-- [Features](Features.md)
-- [Programming Rules](Programming-rules.md)
+- [Deliverable 1](Deliverable-1)
+- [Deliverable 2](Deliverable-2)
+- [Deployment](Deployment)
+- [Screenshots](Screenshots)
+- [Features](Features)
+- [Programming Rules](Programming-rules)
 
 ## Features
 - User authentication (Admin/Customer)
