@@ -46,8 +46,38 @@ This feature was implemented using the Google Translate API.
 ### Gold and Silver Price API
 
 The application now includes a REST endpoint that fetches real-time prices of gold (XAU) and silver (XAG) from GoldAPI and displays them in the header of the website. This feature enhances the user experience by providing up-to-date market information, which is crucial for customers making informed decisions about purchasing luxury jewelry made from precious metals.
+This endpoint provides the **current price in USD** for precious metals such as **gold (XAU)** and **silver (XAG)**.
 
-The endpoint is accessible via the URL: `https://herzon-teis.duckdns.org/api/metals/prices?metal={metal_symbol}`, where `metal_symbol` can be `XAU` for gold or `XAG` for silver. It returns a JSON response containing the current price of the specified metal in USD. For example, a request to `https://herzon-teis.duckdns.org/api/metals/prices?metal=XAU` might return:
+### Endpoint
+
+```
+GET https://herzon-teis.duckdns.org/api/metals/prices?metal={metal_symbol}
+```
+
+- **`metal_symbol`** can be:
+  - `XAU` for gold
+  - `XAG` for silver
+
+### Internally Calls
+
+This endpoint securely calls the official [`goldapi.io`](https://www.goldapi.io) API:
+
+```bash
+curl -X GET "https://www.goldapi.io/api/XAU/USD" \
+  -H "x-access-token: {hidden}" \
+  -H "Content-Type: application/json"
+```
+
+> ⚠️ The API key is securely stored and **never exposed to clients**.
+
+###  Example Request
+
+```http
+GET /api/metals/prices?metal=XAU
+Host: herzon-teis.duckdns.org
+```
+
+### Example Response
 
 ```json
 {
