@@ -20,6 +20,7 @@ Visit the live demo at [Herzon](https://herzon-teis.duckdns.org)
 - Shopping cart & wishlist
 - Product reviews
 - Admin CRUD for products
+- API for translations and live prices of gold and silver
 
 ### Team
 - Juan Felipe Restrepo (Architect)
