@@ -153,6 +153,23 @@ It returns a .ZIP file with 1 to N files
 
 This provides our clients with a very insightful functionality.
 
+### Generate order receipt as downloadable PDF
+
+The app can create a PDF from the item data on an order.
+It generates a single PDF containing all the products, their quantities, and prices.
+This is useful for our clients to track their costs and also to keep an official receipt for their purchases, which can be used for accounting or future reference.
+
+![image](https://github.com/user-attachments/assets/925f614d-9867-42dc-accc-fc537f9dd9c0)
+
+It return 1 PDF file with all the information of the user and the jewels
+
+**Implementation Details**:
+- the app uses an interface to provide services to the controller 
+- Use pdfbox dependecy to create the pdfs 
+- Use a (`form`) in the front end to pass everything needed, using the (`CartItem`) table.
+
+This provides our clients with a very usefull functionality.
+
 ### Production Deployment
 
 The application was successfully deployed to a production environment using Docker Swarm. The deployment process involved creating a Docker image, pushing it to a container registry, and deploying it to an AWS EC2 instance. The application is now accessible via the domain `herzon-teis.duckdns.org`, and SSL is managed by Nginx Proxy Manager.
