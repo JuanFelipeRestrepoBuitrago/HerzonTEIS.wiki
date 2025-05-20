@@ -130,7 +130,7 @@ The app can create a PDF from the item data on an order.
 It gives our customers the opportunity to verify the authenticity of our products.
 It is also useful for customers who want to sell our products themselves.
 
-![image](https://github.com/user-attachments/assets/4b791147-6a9d-488f-a938-9817a094b6e5)
+![authentic-jewels](https://github.com/user-attachments/assets/4b791147-6a9d-488f-a938-9817a094b6e5)
 
 it's done by an endpoint 
 
