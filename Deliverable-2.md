@@ -13,7 +13,7 @@
   - [Rest Endpoint](#rest-endpoint)
   - [Production Deployment](#production-deployment)
   - [Generate authenticity certificate as PDF for selected jewels](#generate-authenticity-certificate-as-pdf-for-selected-jewels)
-  - [Generate order receipt as downloadable PDF](#PDF)
+  - [Generate order receipt as downloadable PDF](#generate-order-receipt-as-downloadable-pdf)
 
 
 
