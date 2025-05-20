@@ -12,7 +12,7 @@
   - [Unit Testing](#unit-testing)
   - [Rest Endpoint](#rest-endpoint)
   - [Production Deployment](#production-deployment)
-  - [Generate authenticity certificate as PDF for selected jewels](#authentic jewels)
+  - [Generate authenticity certificate as PDF for selected jewels](#authentic-jewels)
   - [Generate order receipt as downloadable PDF](#PDF)
 
 
