@@ -12,6 +12,12 @@
   - [Unit Testing](#unit-testing)
   - [Rest Endpoint](#rest-endpoint)
   - [Production Deployment](#production-deployment)
+  - [Generate authenticity certificate as PDF for selected jewels]
+  - [Generate order receipt as downloadable PDF]
+
+
+
+
 
 ## Logo
 ![HERZON LOGO](https://github.com/user-attachments/assets/b86e20b3-49da-4af0-b396-452833a37459)
