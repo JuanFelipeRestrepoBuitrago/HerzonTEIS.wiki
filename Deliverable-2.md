@@ -137,6 +137,8 @@ it's done by an endpoint
 ```
 
 !and the result!
+
+
 ![image](https://github.com/user-attachments/assets/c00bf8b7-0a70-47c8-93d6-07870092d459)
 
 It returns a .ZIP file with 1 to N files
