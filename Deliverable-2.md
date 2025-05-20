@@ -124,6 +124,25 @@ The application now includes a REST endpoint that provides a list of all the exi
 
 ![Rest Endpoint](./screenshots/rest-endpoint-2.png)
 
+### Generate authenticity certificate as PDF for selected jewels
+
+The app is capeable of create an PDF from the data of the items on a order 
+
+![image](https://github.com/user-attachments/assets/4b791147-6a9d-488f-a938-9817a094b6e5)
+
+it's done by an endpoint 
+
+```http
+/api/documents/certify
+```
+
+!and the result!
+![image](https://github.com/user-attachments/assets/c00bf8b7-0a70-47c8-93d6-07870092d459)
+
+It returns a .ZIP file with 1 to N files
+
+**Implementation Details**:
+
 ### Production Deployment
 
 The application was successfully deployed to a production environment using Docker Swarm. The deployment process involved creating a Docker image, pushing it to a container registry, and deploying it to an AWS EC2 instance. The application is now accessible via the domain `herzon-teis.duckdns.org`, and SSL is managed by Nginx Proxy Manager.
