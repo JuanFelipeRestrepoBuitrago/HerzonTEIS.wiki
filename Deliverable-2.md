@@ -126,7 +126,9 @@ The application now includes a REST endpoint that provides a list of all the exi
 
 ### Generate authenticity certificate as PDF for selected jewels
 
-The app is capeable of create an PDF from the data of the items on a order 
+The app can create a PDF from the item data on an order.
+It gives our customers the opportunity to verify the authenticity of our products.
+It is also useful for customers who want to sell our products themselves.
 
 ![image](https://github.com/user-attachments/assets/4b791147-6a9d-488f-a938-9817a094b6e5)
 
@@ -144,6 +146,12 @@ it's done by an endpoint
 It returns a .ZIP file with 1 to N files
 
 **Implementation Details**:
+- the app uses an interface to provide services to the controller 
+- Use pdfbox dependecy to create the pdfs 
+- Use a (`form`) in the front end to pass everything needed.
+
+
+This provides our clients with a very insightful functionality.
 
 ### Production Deployment
 
